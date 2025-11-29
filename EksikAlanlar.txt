@@ -1,0 +1,6 @@
+
+
+
+Asgari Ücret Kontrolü:
+Çalışan: 11684 Babaeski | Asgari Ücretli olmayan çalışan için (Ücret: 833,33) Asgari Ücretli alanı boş olmalıdır. Şu anki değer: 'X'
+
