@@ -31,3 +31,4 @@ C:\Users\gokhan.kaya\OneDrive - Aster Textile\Desktop\BELGELERİM\VsStudioProjec
 C:\Users\gokhan.kaya\OneDrive - Aster Textile\Desktop\BELGELERİM\VsStudioProjectsC#\CalisanVeriKontrol\bin\Debug\net9.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
 C:\Users\gokhan.kaya\OneDrive - Aster Textile\Desktop\BELGELERİM\VsStudioProjectsC#\CalisanVeriKontrol\bin\Debug\net9.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
 C:\Users\gokhan.kaya\OneDrive - Aster Textile\Desktop\BELGELERİM\VsStudioProjectsC#\CalisanVeriKontrol\bin\Debug\net9.0\runtimes\win\lib\netcoreapp3.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\gokhan.kaya\OneDrive - Aster Textile\Desktop\BELGELERİM\VsStudioProjectsC#\CalisanVeriKontrol\obj\Debug\net9.0\CalisanVeriKontrol.sourcelink.json

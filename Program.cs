@@ -10,7 +10,7 @@ class Program
     {
 
         string excelIsmi = args[0];
-        string excelYolu = $@"C://Users//gokhan.kaya//OneDrive - Aster Textile//Desktop//İNDİRME KLASÖRÜ//SAP_İNDİRİLEN_RAPORLAR//{excelIsmi}";
+        string excelYolu = $@"C://Users//gokhan.kaya//OneDrive - Aster Textile//Desktop//İNDİRME KLASÖRÜ//SapDowoland//{excelIsmi}";
 
 
         string eskiDosya = Path.Combine(Directory.GetCurrentDirectory(), "EksikAlanlar.txt");
