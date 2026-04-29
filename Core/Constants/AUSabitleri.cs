@@ -5,11 +5,11 @@ namespace CalisanVeriKontrol;
 public static class AUSabitleri
 {
     
-    public static Decimal GunlukNet = 736.82m;
-    public static Decimal GunlukNetEmekli = 792.08m;
-    public static Decimal AylikNet = 22104.67m;
-    public static Decimal AylikNetEmekli = 23762.40m;
-    public static Decimal StajyerAylikUcret = 6631.40m;
+    public static Decimal GunlukNet = 935.85m;
+    public static Decimal GunlukNetEmekli = 1006.04m;
+    public static Decimal AylikNet = 28075.50m;
+    public static Decimal AylikNetEmekli = 30181.20m;
+    public static Decimal StajyerAylikUcret = 8423m;
     
    
     public static List<Decimal> AUListesi()

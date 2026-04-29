@@ -1,0 +1,43 @@
+Eksik Alanlar:
+Çalışan: 8264 Merkez | UcretTuru, ParaBirimiAnahtari
+
+Eksik IBAN Bilgileri:
+
+Eksik IBAN Hesap Bilgileri:
+
+Asgari Ücret Kontrolü:
+
+Çalışan: 9810 Merkez | Asgari Ücretli olmayan çalışan için (Ücret: 43750) Asgari Ücretli alanı boş olmalıdır. Şu anki değer: 'X'
+Çalışan: 11884 Erbaa | Asgari Ücretli olmayan çalışan için (Ücret: 37500) Asgari Ücretli alanı boş olmalıdır. Şu anki değer: 'X'
+
+Normal Emekli Kontrolü:
+Çalışan: 299 Merkez | Normal çalişanlar için Belge Turu Kodu '01' olmalidir.
+Çalışan: 312 Merkez | Normal çalişanlar için Belge Turu Kodu '01' olmalidir.
+Çalışan: 2833 Erbaa | Normal çalişanlar için Belge Turu Kodu '01' olmalidir.
+Çalışan: 5373 Merkez | Normal çalişanlar için Belge Turu Kodu '01' olmalidir.
+Çalışan: 6341 Merkez | Normal çalişanlar için Belge Turu Kodu '01' olmalidir.
+Çalışan: 7189 Merkez | Emekli çalişanlar için Belge Turu Kodu '02' olmalidir.
+Çalışan: 8264 Merkez | Normal çalişanlar için Belge Turu Kodu '01' olmalidir.
+Çalışan: 8702 Merkez | Normal çalişanlar için Belge Turu Kodu '01' olmalidir.
+Çalışan: 9317 Merkez | Emekli çalişanlar için Belge Turu Kodu '02' olmalidir.
+Çalışan: 10298 Babaeski | Normal çalişanlar için Belge Turu Kodu '01' olmalidir.
+Çalışan: 11375 Babaeski | Emekli çalişanlar için Belge Turu Kodu '02' olmalidir.
+Çalışan: 11461 Babaeski | Normal çalişanlar için Belge Turu Kodu '01' olmalidir.
+Çalışan: 11463 Babaeski | Normal çalişanlar için Belge Turu Kodu '01' olmalidir.
+Çalışan: 11510 Merkez | Emekli çalişanlar için Belge Turu Kodu '02' olmalidir.
+Çalışan: 11511 Merkez | Emekli çalişanlar için Belge Turu Kodu '02' olmalidir.
+Çalışan: 11647 Merkez | Emekli çalişanlar için Belge Turu Kodu '02' olmalidir.
+Çalışan: 11666 Merkez | Emekli çalişanlar için Belge Turu Kodu '02' olmalidir.
+Çalışan: 11727 Merkez | Emekli çalişanlar için Belge Turu Kodu '02' olmalidir.
+Çalışan: 11777 Merkez | Normal çalişanlar için Belge Turu Kodu '01' olmalidir.
+
+Ücret Türü Kontrolü:
+
+Direkt/İndirekt Kontrolü:
+Çalışan: 2037 Erbaa | Çalişanin Istihdam Kosullari '730' içeriyor ise DE alanı 'INDIRECT' olmalidir
+Çalışan: 5871 Erbaa | Çalişanin Istihdam Kosullari '730' içeriyor ise DE alanı 'INDIRECT' olmalidir
+Çalışan: 6105 Erbaa | Çalişanin Istihdam Kosullari '730' içeriyor ise DE alanı 'INDIRECT' olmalidir
+Çalışan: 7611 Erbaa | Çalişanin Istihdam Kosullari '730' içeriyor ise DE alanı 'INDIRECT' olmalidir
+Çalışan: 9721 Erbaa | Çalişanin Istihdam Kosullari '730' içeriyor ise DE alanı 'INDIRECT' olmalidir
+Çalışan: 9731 Erbaa | Çalişanin Istihdam Kosullari '730' içeriyor ise DE alanı 'INDIRECT' olmalidir
+Çalışan: 10202 Erbaa | Çalişanin Istihdam Kosullari '730' içeriyor ise DE alanı 'INDIRECT' olmalidir

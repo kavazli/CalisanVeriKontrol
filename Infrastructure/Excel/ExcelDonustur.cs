@@ -78,6 +78,7 @@ public class ExcelDonustur
                 calisan.IBAN = sayfa.Cells[satir, 23].Text;
                 calisan.BankaAnahtari = sayfa.Cells[satir, 24].Text;
                 calisan.BankaHesapNumarasi = sayfa.Cells[satir, 25].Text;
+                calisan.DE = sayfa.Cells[satir, 26].Text;
 
                 _calisanlar.Add(calisan);
             }

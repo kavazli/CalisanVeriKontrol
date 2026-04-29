@@ -14,6 +14,7 @@ public interface IVeriDogrulama
     public List<Eksiklik> NormalEmekliKontrol(List<Calisan> calisanlar);
     public List<Eksiklik> AsgariUcretKontrol(List<Calisan> calisanlar);
     public List<Eksiklik> UcretKontrol(List<Calisan> calisanlar);
+    public List<Eksiklik> Direkt_Indirek_Kontrol(List<Calisan> calisanlar);
     
 
 }

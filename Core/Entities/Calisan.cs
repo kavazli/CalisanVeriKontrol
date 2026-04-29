@@ -29,6 +29,7 @@ public class Calisan
     public string? IBAN { get; set; }
     public string? BankaAnahtari { get; set; }
     public string? BankaHesapNumarasi { get; set; }
+    public string? DE { get; set; }
 
 
 

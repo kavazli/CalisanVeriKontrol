@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CalisanVeriKontrol")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+01b3273832b8ad77bcf20c23842a3355e9eb526a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4495d658c382d70c9f7d38c39ada85b80c60c9a5")]
 [assembly: System.Reflection.AssemblyProductAttribute("CalisanVeriKontrol")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CalisanVeriKontrol")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -240,4 +240,30 @@ public class VeriDogrulama : IVeriDogrulama
     }
 
    
+
+    public List<Core.Entities.Eksiklik> Direkt_Indirek_Kontrol(List<Calisan> calisanlar)
+    {
+        return calisanlar
+            .AsParallel()
+            .Where(c => !string.IsNullOrWhiteSpace(c.IstihdamKosullari) &&
+                        !string.IsNullOrWhiteSpace(c.DE)) // IstihdamKosullari ve Direkt_Indirek boş olmayanları filtrele
+            .Select(calisan =>
+            {
+                var eksikAlanlar = new List<string>();
+
+                if (calisan.IstihdamKosullari.Contains("730") && calisan.DE != "INDIRECT")
+                {
+                    eksikAlanlar.Add("Çalişanin Istihdam Kosullari '730' içeriyor ise DE alanı 'INDIRECT' olmalidir");
+                }
+                else if (calisan.IstihdamKosullari.Contains("720") && calisan.DE != "DIRECT")
+                {
+                    eksikAlanlar.Add("Çalişanin Istihdam Kosullari '720' içeriyor ise DE alanı 'DIRECT' olmalidir");
+                }
+                return new Core.Entities.Eksiklik(calisan, eksikAlanlar);
+            })
+            .Where(eksiklik => eksiklik.EksikAlanlar.Count > 0) // Sadece hatası olan kayıtları al
+            .ToList();
+    }
+
+
 }

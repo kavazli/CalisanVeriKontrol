@@ -36,10 +36,11 @@ class Program
         var normalEmekli = dogrulama.NormalEmekliKontrol(calisanlar);
         var asgari = dogrulama.AsgariUcretKontrol(calisanlar);
         var ucret = dogrulama.UcretKontrol(calisanlar);
+        var direktIndirek = dogrulama.Direkt_Indirek_Kontrol(calisanlar);
 
         // 3) Yazdır
         Yazdir  Yazdir = new Yazdir();
-        Yazdir.TxtYaz(eksik, iban, ibanHesap, asgari, ucret);
+        Yazdir.TxtYaz(eksik, iban, ibanHesap, normalEmekli, asgari, ucret, direktIndirek);
         Console.WriteLine("Bitti. 'EksikAlanlar.txt' yazıldı.");
     }
 }
